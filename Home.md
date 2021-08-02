@@ -38,8 +38,10 @@ Las prácticas PLC y PLXC tienen que ver con el [examen de Febrero](https://gith
 
 El procesador PLC es la práctica base para lo que se pedirá en el examen de Febrero, que será una expansión del procesador PLXC.  
 
+_Si quieres ver cómo se ha hecho paso a paso, puedes revisar su [historial de commits](https://github.com/15Galan/asignatura-302/commits/master/Pr%C3%A1ctica%20final/Entrega)._
 
-* **PLXC: extensiones de PLXC hasta 2014, con un 10**
+
+* **PLXC: extensión de 2014, con un 1.3 (😔)**
 
 El procesador PLXC es un procesador que tiene como base el procesador PLC, pero que amplía sus funcionalidades.  
 
