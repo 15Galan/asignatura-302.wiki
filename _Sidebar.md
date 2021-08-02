@@ -1,5 +1,5 @@
-* [Inicio](https://github.com/15Galan/asignatura-302/wiki/Inicio-y-Contenido)
-    * [Contenido del Repositorio](https://github.com/15Galan/asignatura-302/wiki/Inicio-y-Contenido#contenido)
+* [Inicio](https://github.com/15Galan/asignatura-302/wiki/Home)
+    * [Contenido del Repositorio](https://github.com/15Galan/asignatura-302/wiki/Home#contenido)
 
 **Sobre la asignatura**
 * [Método de Evaluación](https://github.com/15Galan/asignatura-302/wiki/M%C3%A9todo-de-Evaluaci%C3%B3n)
